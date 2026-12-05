@@ -1,6 +1,8 @@
 from tkinter import *
 import random
 
+import utils.transport
+import utils.session
 GAME_WIDTH = 700
 GAME_HEIGHT = 700
 SPEED = 150
